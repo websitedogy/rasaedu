@@ -1,0 +1,6 @@
+.env
+.env.*
+/logs/*
+!/logs/.gitkeep
+/uploads/*
+!/uploads/.gitkeep

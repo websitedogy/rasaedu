@@ -1,0 +1,1 @@
+<?php echo "Admin folder working! Path: " . __FILE__; ?>
